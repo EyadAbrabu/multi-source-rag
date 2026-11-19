@@ -1,0 +1,49 @@
+# Python 3.10 - 3.14 (LangChain 1.x needs >= 3.10). On 3.14 WordLlama is skipped (no build yet).
+# Tested together on Python 3.13. Exact tested versions: requirements-lock.txt
+#
+# Tip (Windows / Linux without an NVIDIA GPU): install the small CPU build of PyTorch first,
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# then:
+#   pip install -r requirements.txt
+
+# --- LangChain ---------------------------------------------------------------
+langchain>=1.0,<2
+langchain-core>=1.6,<2
+langchain-community>=0.4,<0.5          # PyPDFLoader
+langchain-text-splitters>=1.0,<2
+langchain-chroma>=1.0,<2
+langchain-openai>=1.0,<2
+langchain-ollama>=1.0,<2               # optional free local LLM (LLM_PROVIDER=ollama)
+langchain-huggingface[full]>=1.2,<2
+
+# --- Embeddings, vector DB, search -------------------------------------------
+sentence-transformers>=5.2,<6          # MiniLM / MPNet / BGE (pulls in torch)
+chromadb>=1.0,<2
+faiss-cpu>=1.8                         # index benchmark (Flat / IVF / HNSW / PQ / LSH)
+rank-bm25>=0.2.2                       # keyword + hybrid search
+wordllama>=0.3; python_version < "3.14"   # tiny static embeddings; no Python 3.14 build yet, skipped there
+scikit-learn>=1.4                      # LSA baseline (TF-IDF + SVD), PCA plots
+openai>=1.40
+
+# --- Document loading ----------------------------------------------------------
+pypdf>=5.0
+beautifulsoup4>=4.12
+lxml>=5.0
+requests>=2.31
+youtube-transcript-api>=1.0,<2
+
+# --- App, evaluation, plots ------------------------------------------------------
+streamlit>=1.40
+python-dotenv>=1.0
+pydantic>=2.7
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+tabulate>=0.9                          # markdown tables in results/
+tqdm>=4.66
+
+# --- Notebook + tests ---------------------------------------------------------------
+jupyter>=1.0
+nbformat>=5.9
+pytest>=8.0
+fpdf2>=2.7                              # builds the test PDF

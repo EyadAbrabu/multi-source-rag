@@ -1,0 +1,53 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials*.json
+service-account*.json
+
+# Private sources, generated indexes, caches, and logs
+data/
+uploads/
+downloads/
+chroma/
+chroma_db/
+.chroma/
+vectorstore/
+vector_store/
+indexes/
+models/
+.cache/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+logs/
+
+# Local output; curated evaluation results should be reviewed separately
+outputs/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Ignores are safeguards, not a substitute for reviewing staged files/history.
