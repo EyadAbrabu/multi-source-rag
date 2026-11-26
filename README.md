@@ -204,3 +204,8 @@ Retrieval and citations do not guarantee factual answers. The relevance gate can
 Credit all project contributors with their agreement before public release. No license has been selected or included yet; see the [licensing notes](docs/licensing.md). Source materials and third-party components may have separate terms.
 
 Before uploading, follow the [publication checklist](docs/publication-checklist.md). Keep credentials, private documents, local indexes, and unreviewed outputs out of the repository.
+
+
+## Try a small local demo
+
+An original fictional corpus is included for reviewers who do not have the university dataset. See the [local demo guide](examples/demo/README.md) for installation prerequisites, ingestion commands, and sample questions. The demo still requires embedding weights and the configured generation provider; end-to-end results have not yet been verified.
