@@ -1,0 +1,9 @@
+{
+  "sources": [{
+    "id": "demo-library",
+    "type": "web",
+    "title": "Fictional Willow Library visitor guide",
+    "url": "https://example.invalid/demo-library",
+    "topic": "fictional demo fixture"
+  }]
+}
